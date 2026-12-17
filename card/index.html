@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>James Attree</title>
+  <meta name="description" content="I build intelligent systems and playful software. Save my contact or see what I'm building.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    @font-face { font-family: 'Space Grotesk'; src: url(space-grotesk.woff2) format('woff2'); font-weight: 300 700; font-display: swap; }
+    @font-face { font-family: 'JetBrains Mono'; src: url(jetbrains-mono.woff2) format('woff2'); font-weight: 100 800; font-display: swap; }
+    /* Colors match jamesattree.com */
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5f7; --surface: #fff; --fg: #0d1017; --fg-soft: #4a5160; --fg-faint: #5d6472;
+      --line: #dfe3e9; --accent: #1f7a3f; --on-accent: #fff; --live: #15803d; --build: #b45309;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d10; --surface: #13161b; --fg: #eef0f3; --fg-soft: #b3b9c4; --fg-faint: #8b93a1;
+        --line: #242932; --accent: #3ddc84; --on-accent: #06210f; --live: #4ade80; --build: #fbbf24;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      min-height: 100vh; min-height: 100svh;
+      background: var(--bg); color: var(--fg);
+      font: 400 1rem/1.5 'Space Grotesk', system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 28rem; margin: 0 auto; padding: 1.75rem 1rem 2rem; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: .375rem; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: .75rem; color: var(--fg-faint); }
+    .who { display: flex; align-items: center; gap: 1rem; }
+    .who img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 2px var(--line); }
+    .strip {
+      height: 4px; width: 10rem; margin-top: .5rem; border-radius: 4px;
+      background: linear-gradient(90deg, #2986cc 0 9.09%, #a4beff 0 18.18%, #fff2cc 0 27.27%, #fff2ac 0 36.36%, #97a1aa 0 45.45%, #00c265 0 54.55%, #6aa84f 0 63.64%, #00a958 0 72.73%, #38761d 0 81.82%, #93c47d 0 90.91%, #d6ffc3 0);
+    }
+    h1 { margin-top: 1.5rem; font-size: 3.75rem; line-height: .92; letter-spacing: -.025em; font-weight: 700; }
+    .line { margin-top: 1.25rem; font-size: 1.375rem; line-height: 1.375; font-weight: 500; }
+    .line b { font-weight: 500; color: var(--accent); }
+    .actions { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 1.5rem; }
+    .btn { padding: .875rem 1rem; border: 1px solid var(--line); border-radius: 99px; text-align: center; font-weight: 600; }
+    .btn:active { border-color: var(--fg); }
+    .btn.main { grid-column: 1 / -1; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+    ul { list-style: none; padding: 0; margin-top: 1.75rem; border: 1px solid var(--line); border-radius: 1rem; overflow: hidden; }
+    li + li { border-top: 1px solid var(--line); }
+    li a { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .875rem 1.25rem; }
+    li a:hover, li a:active { background: var(--surface); }
+    li a:focus-visible { outline-offset: -3px; }
+    li strong { display: block; font-weight: 600; }
+    .status { display: inline-flex; align-items: center; gap: .375rem; font-weight: 600; white-space: nowrap; }
+    .status::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .live { color: var(--live); } .build { color: var(--build); }
+    .more { display: flex; flex-wrap: wrap; gap: 0 1.5rem; margin-top: 1.25rem; }
+    .more a { padding: .625rem 0; font-weight: 500; color: var(--fg-soft); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="who">
+      <img src="james.jpg" alt="" width="72" height="72">
+      <div>
+        <p class="mono">Robotics &amp; AI / Quantum computing / Games</p>
+        <div class="strip" aria-hidden="true"></div>
+      </div>
+    </div>
+    <h1>James<br>Attree</h1>
+    <p class="line">I build intelligent systems and <b>playful software</b>.</p>
+
+    <div class="actions">
+      <a class="btn main" href="james-attree.vcf">Save my contact</a>
+      <a class="btn" href="mailto:jamesjcattree@gmail.com">Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/jamesattree/">LinkedIn</a>
+    </div>
+
+    <ul aria-label="What I do now">
+      <li><a href="https://autolab.berkeley.edu"><span><strong>UC Berkeley AUTOLAB</strong><span class="mono">Lab manager</span></span></a></li>
+      <li><a href="https://hulofuse.com"><span><strong>Hulofuse</strong><span class="mono">Co-founder</span></span><span class="mono status live">Live</span></a></li>
+      <li><a href="https://brainstack.app"><span><strong>BrainStack</strong><span class="mono">Co-founder</span></span></a></li>
+      <li><a href="https://tankcrew.net"><span><strong>Tank Crew</strong><span class="mono">Game developer</span></span><span class="mono status build">In development</span></a></li>
+    </ul>
+
+    <div class="more">
+      <a href="https://jamesattree.com">Full website</a>
+      <a href="https://jamesattree.com/cv">CV</a>
+      <a href="https://github.com/JamesJCAttree">GitHub</a>
+      <a href="https://jamesattree.itch.io/">itch.io</a>
+    </div>
+  </main>
+</body>
+</html>
